@@ -2,9 +2,9 @@
 # Called by: Admin through function tag.
 
 # Remove Scheduled Functions
-schedule clear #uhc:game/second
-schedule clear #uhc:lobby/second
-schedule clear #uhc:game/minute
+# schedule clear #uhc:game/second
+# schedule clear #uhc:lobby/second
+# schedule clear #uhc:game/minute
 
 # Set lobby to air
 execute positioned 0 255 0 run fill ~-25 250 ~-25 ~24 255 ~24 air
