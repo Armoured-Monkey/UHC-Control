@@ -4,25 +4,29 @@
             "trigger": "minecraft:location",
             "conditions": {
                 "player": {
-                    "location": {
-                        "position": {
-                            "x": {
-                                "min": 22,
-                                "max": 23
-                            },
-                            "y": {
-                                "min": 251,
-                                "max": 252
-                            },
-                            "z": {
-                                "min": -23,
-                                "max": -22
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "location": {
+                            "position": {
+                                "x": {
+                                    "min": 22,
+                                    "max": 23
+                                },
+                                "y": {
+                                    "min": 251,
+                                    "max": 252
+                                },
+                                "z": {
+                                    "min": -23,
+                                    "max": -22
+                                }
                             }
-                        }
-                    },
-                    "stepping_on": {
-                        "block": {
-                            "blocks": "minecraft:gold_block"
+                        },
+                        "stepping_on": {
+                            "block": {
+                                "blocks": "minecraft:gold_block"
+                            }
                         }
                     }
                 }
